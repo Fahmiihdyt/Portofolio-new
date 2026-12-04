@@ -3,234 +3,254 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ahmad Fahmi Hidayat | Portofolio</title>
+  <title>Ahmad Fahmi Hidayat - Portofolio</title>
+  <meta name="description" content="Portofolio Ahmad Fahmi Hidayat, mahasiswa Sistem Informasi UNSIKA. Proyek web dan desain UI/UX.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- NAVBAR -->
-  <header class="navbar" id="navbar">
-    <div class="container nav-inner">
-      <a href="#home" class="logo">Fahmi</a>
-      <nav>
-        <ul class="nav-links">
-          <li><a href="#about">Tentang</a></li>
-          <li><a href="#projects">Proyek</a></li>
-          <li><a href="#skills">Skill</a></li>
-          <li><a href="#experience">Pengalaman</a></li>
-          <li><a href="#contact">Kontak</a></li>
-        </ul>
-      </nav>
+<header class="top">
+  <div class="wrap top-inner">
+    <a href="#atas" class="brand">Ahmad Fahmi Hidayat</a>
+    <nav>
+      <a href="#proyek">Proyek</a>
+      <a href="#uiux">UI/UX</a>
+      <a href="#organisasi">Organisasi</a>
+      <a href="#skill">Skill</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="intro wrap" id="atas">
+    <div class="intro-text">
+      <p class="small">Jakarta &middot; Sistem Informasi, UNSIKA</p>
+      <h1>Ahmad Fahmi Hidayat</h1>
+      <p class="lead">
+        Saya mahasiswa semester 5 Sistem Informasi di Universitas Singaperbangsa Karawang (IPK 3,80).
+        Dua hal yang paling saya nikmati sekarang: merancang tampilan aplikasi di Figma, dan membangunnya
+        jadi aplikasi web yang benar-benar jalan.
+      </p>
+      <p>
+        Halaman ini isinya proyek-proyek yang sudah saya kerjakan, lengkap dengan tampilannya.
+        Gambar bisa diklik untuk diperbesar.
+      </p>
+      <p class="links">
+        <a href="mailto:fahmi131005@gmail.com">Email</a>
+        <a href="https://github.com/Fahmiihdyt" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/ahmad-fahmi-hidayat-3985243b0" target="_blank">LinkedIn</a>
+        <a href="Portofolio.pdf" download>Unduh PDF</a>
+      </p>
     </div>
-  </header>
+    <img src="Foto.jpeg" alt="Foto Ahmad Fahmi Hidayat" class="portrait">
+  </section>
 
-  <main>
+  <!-- PROYEK WEB -->
+  <section class="wrap block" id="proyek">
+    <h2>Proyek Web</h2>
 
-    <!-- HOME -->
-    <section class="hero" id="home">
-      <div class="container hero-inner">
-        <div class="hero-text">
-          <p class="hero-label">Mahasiswa Sistem Informasi, UNSIKA</p>
-          <h1>Ahmad Fahmi Hidayat</h1>
-          <p class="hero-desc">
-            Tertarik di UI/UX Design, pengembangan aplikasi web, dan Data Analytics.
-            Biasa bikin desain di Figma dan bikin aplikasi web pakai Laravel, PHP, dan MySQL.
-          </p>
-          <div class="hero-buttons">
-            <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
-            <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
-          </div>
-        </div>
-
-        <!-- Ganti div ini dengan foto kamu: <img src="images/foto.jpg" alt="Foto Fahmi" class="hero-photo"> -->
-      <img src="Foto.jpeg" alt="Foto Fahmi" class="hero-photo">
+    <article class="project">
+      <div class="project-info">
+        <p class="num">01</p>
+        <h3>Sistem Informasi Perpustakaan</h3>
+        <dl>
+          <dt>Waktu</dt><dd>November 2026</dd>
+          <dt>Stack</dt><dd>Laravel, PHP, MySQL</dd>
+          <dt>Jenis</dt><dd>Aplikasi web</dd>
+        </dl>
       </div>
-    </section>
+      <div class="project-body">
+        <p>
+          Aplikasi untuk mengelola operasional perpustakaan, dari data buku sampai transaksi
+          peminjaman dan pengembalian.
+        </p>
+        <ul>
+          <li>Kelola kategori, buku, anggota, dan pengguna (tambah, detail, edit, hapus).</li>
+          <li>Peminjaman dan pengembalian mencatat petugas, tanggal pinjam, jatuh tempo, tanggal kembali, dan status. Stok buku ikut berubah otomatis.</li>
+          <li>Login dengan pembagian hak akses: admin dan petugas.</li>
+          <li>Dashboard ringkasan: jumlah judul, total stok, anggota, dan buku yang sedang dipinjam.</li>
+        </ul>
+        <div class="gallery">
+          <figure class="wide"><img class="zoom" src="images/perpus-dashboard.jpg" alt="Dashboard sistem perpustakaan"><figcaption>Dashboard</figcaption></figure>
+          <figure><img class="zoom" src="images/perpus-buku.jpg" alt="Daftar buku"><figcaption>Data buku</figcaption></figure>
+          <figure><img class="zoom" src="images/perpus-peminjaman.jpg" alt="Daftar peminjaman"><figcaption>Daftar peminjaman</figcaption></figure>
+          <figure><img class="zoom" src="images/perpus-kategori.jpg" alt="Daftar kategori"><figcaption>Kategori buku</figcaption></figure>
+          <figure><img class="zoom" src="images/perpus-pengguna.jpg" alt="Kelola pengguna"><figcaption>Pengguna dengan role admin dan petugas</figcaption></figure>
+          <figure><img class="zoom" src="images/perpus-login.jpg" alt="Halaman login"><figcaption>Halaman login</figcaption></figure>
+        </div>
+      </div>
+    </article>
 
-    <!-- ABOUT -->
-    <section id="about">
-      <div class="container">
-        <h2>Tentang Saya</h2>
-        <p class="about-text">
-          Saya mahasiswa semester 5 Program Studi Sistem Informasi di Universitas Singaperbangsa Karawang
-          dengan IPK 3,80. Saya sudah terbiasa mengerjakan tugas sendiri maupun dalam tim, baik di
-          kelas maupun lewat organisasi dan kepanitiaan. Sekarang saya lagi fokus memperdalam
-          UI/UX dan pengembangan web.
+    <article class="project">
+      <div class="project-info">
+        <p class="num">02</p>
+        <h3>GO PORTOMI</h3>
+        <dl>
+          <dt>Waktu</dt><dd>April 2026</dd>
+          <dt>Stack</dt><dd>PHP, MySQL</dd>
+          <dt>Jenis</dt><dd>Aplikasi web</dd>
+        </dl>
+      </div>
+      <div class="project-body">
+        <p>
+          Aplikasi untuk mengelola portofolio pribadi. Setelah login, pengguna bisa mengatur jenis
+          portofolio dan isi portofolionya dari satu dashboard.
+        </p>
+        <ul>
+          <li>Login dan registrasi akun.</li>
+          <li>Dashboard berisi jumlah jenis dan jumlah portofolio milik pengguna, plus menu cepat.</li>
+          <li>Kelola jenis portofolio dan data portofolio (CRUD), dengan pencarian berdasarkan judul.</li>
+        </ul>
+        <div class="gallery">
+          <figure class="wide"><img class="zoom" src="images/portomi-dashboard.jpg" alt="Dashboard GO PORTOMI"><figcaption>Dashboard</figcaption></figure>
+          <figure><img class="zoom" src="images/portomi-jenis.jpg" alt="Halaman jenis portofolio"><figcaption>Kelola jenis portofolio</figcaption></figure>
+          <figure><img class="zoom" src="images/portomi-portofolio.jpg" alt="Halaman portofolio"><figcaption>Kelola portofolio</figcaption></figure>
+          <figure><img class="zoom" src="images/portomi-login.jpg" alt="Halaman login GO PORTOMI"><figcaption>Halaman login</figcaption></figure>
+        </div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-info">
+        <p class="num">03</p>
+        <h3>Basis Data Apotek Online</h3>
+        <dl>
+          <dt>Waktu</dt><dd>Mei 2025</dd>
+          <dt>Stack</dt><dd>MySQL</dd>
+          <dt>Jenis</dt><dd>Perancangan database</dd>
+        </dl>
+      </div>
+      <div class="project-body">
+        <p>
+          Perancangan dan pengelolaan database untuk aplikasi apotek online, mencakup data produk obat
+          dan transaksi. Saya membuat ERD dan melakukan normalisasi supaya data konsisten dan efisien.
         </p>
       </div>
-    </section>
+    </article>
+  </section>
 
-    <!-- PROJECTS -->
-    <section id="projects" class="bg-light">
-      <div class="container">
-        <h2>Proyek</h2>
-        <div class="cards">
+  <!-- UI/UX -->
+  <section class="wrap block" id="uiux">
+    <h2>Desain UI/UX</h2>
 
-          <div class="card">
-            <h3>Sistem Informasi Perpustakaan</h3>
-            <p class="card-date">November 2026</p>
-            <ul>
-              <li>Aplikasi web untuk mengelola data buku, kategori, dan anggota perpustakaan.</li>
-              <li>Fitur peminjaman dan pengembalian buku, stok ikut berubah otomatis.</li>
-              <li>Ada login, pembagian hak akses, dan dashboard untuk memantau aktivitas.</li>
-            </ul>
-            <div class="tags">
-              <span>Laravel</span>
-              <span>PHP</span>
-              <span>MySQL</span>
-            </div>
-          </div>
-
-          <div class="card">
-            <h3>Website Portofolio Pribadi</h3>
-            <p class="card-date">April 2026</p>
-            <ul>
-              <li>Website untuk menampilkan profil, skill, dan hasil proyek.</li>
-              <li>Pakai fungsi CRUD supaya isi konten bisa ditambah, diubah, dan dihapus.</li>
-            </ul>
-            <div class="tags">
-              <span>PHP</span>
-              <span>MySQL</span>
-            </div>
-          </div>
-
-          <div class="card">
-            <h3>Basis Data Apotek Online</h3>
-            <p class="card-date">Mei 2025</p>
-            <ul>
-              <li>Merancang database untuk data produk obat dan transaksi.</li>
-              <li>Membuat ERD dan melakukan normalisasi data.</li>
-            </ul>
-            <div class="tags">
-              <span>MySQL</span>
-              <span>ERD</span>
-            </div>
-          </div>
-
+    <article class="project">
+      <div class="project-info">
+        <p class="num">04</p>
+        <h3>ZERO-Step Carbon</h3>
+        <dl>
+          <dt>Tools</dt><dd>Figma</dd>
+          <dt>Jenis</dt><dd>UI aplikasi mobile</dd>
+        </dl>
+      </div>
+      <div class="project-body">
+        <p>
+          Rancangan aplikasi mobile untuk membantu pengguna mengurangi emisi karbon sekaligus memantau
+          risiko bencana di sekitar mereka.
+        </p>
+        <ul>
+          <li>Splash screen, login, dan pembuatan akun.</li>
+          <li>Beranda berisi cuaca, peringatan banjir, menu fitur, dan prakiraan 5 hari.</li>
+          <li>Early Warning untuk banjir dan tanah longsor, lengkap dengan instruksi keselamatan dan kontak darurat.</li>
+          <li>Transportasi umum (bus, kereta, MRT/LRT) dengan estimasi CO2 yang tersimpan, Kegiatan Hijau, dan data hujan dan banjir 30 hari.</li>
+        </ul>
+        <div class="gallery one">
+          <figure><img class="zoom" src="images/zerostep-1.jpg" alt="Layar awal, beranda, dan data hujan ZERO-Step Carbon"><figcaption>Alur awal, beranda, dan data hujan dan banjir</figcaption></figure>
+          <figure><img class="zoom" src="images/zerostep-2.jpg" alt="Early warning, transportasi umum, dan kegiatan hijau"><figcaption>Early Warning, Transportasi Umum, dan Kegiatan Hijau</figcaption></figure>
         </div>
       </div>
-    </section>
+    </article>
 
-    <!-- SKILLS -->
-    <section id="skills">
-      <div class="container">
-        <h2>Skill</h2>
-        <div class="cards">
-
-          <div class="card">
-            <h3>Technical</h3>
-            <div class="tags">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
-              <span>PHP</span>
-              <span>Java</span>
-              <span>C</span>
-              <span>C++</span>
-              <span>Python</span>
-              <span>MySQL</span>
-              <span>Laravel</span>
-              <span>Git</span>
-              <span>GitHub</span>
-            </div>
-          </div>
-
-          <div class="card">
-            <h3>Creative</h3>
-            <div class="tags">
-              <span>UI/UX Design</span>
-              <span>Wireframing</span>
-              <span>Prototyping</span>
-              <span>Figma</span>
-              <span>Canva</span>
-              <span>Visual Design</span>
-              <span>Content Creation</span>
-            </div>
-          </div>
-
-          <div class="card">
-            <h3>Soft Skills</h3>
-            <div class="tags">
-              <span>Komunikasi</span>
-              <span>Kerja Sama Tim</span>
-              <span>Kepemimpinan</span>
-              <span>Koordinasi Proyek</span>
-              <span>Manajemen Waktu</span>
-              <span>Adaptasi</span>
-              <span>Pemecahan Masalah</span>
-            </div>
-          </div>
-
+    <article class="project">
+      <div class="project-info">
+        <p class="num">05</p>
+        <h3>MIBU</h3>
+        <dl>
+          <dt>Tools</dt><dd>Figma</dd>
+          <dt>Jenis</dt><dd>UI aplikasi mobile</dd>
+        </dl>
+      </div>
+      <div class="project-body">
+        <p>
+          Rancangan aplikasi mobile untuk belajar dan mengelola keuangan pribadi, dari onboarding
+          sampai pencatatan keuangan.
+        </p>
+        <ul>
+          <li>Onboarding, login, dan registrasi akun.</li>
+          <li>Modul Belajar Menabung dengan Cerdas dan Belajar Investasi dengan Aman dan Cerdas.</li>
+          <li>Kelola Keuangan Bulanan, Tambah Catatan Keuangan, dan Tambah Target Tabungan.</li>
+        </ul>
+        <div class="gallery one">
+          <figure><img class="zoom" src="images/mibu-1.jpg" alt="Overview alur desain MIBU di Figma"><figcaption>Overview alur: onboarding, akun, tabungan, dan pembelajaran</figcaption></figure>
+          <figure><img class="zoom" src="images/mibu-2.jpg" alt="Modul investasi dan keuangan bulanan MIBU"><figcaption>Modul belajar investasi dan pengelolaan keuangan bulanan</figcaption></figure>
         </div>
       </div>
-    </section>
+    </article>
+  </section>
 
-    <!-- EXPERIENCE -->
-    <section id="experience" class="bg-light">
-      <div class="container">
-        <h2>Pengalaman dan Pendidikan</h2>
-        <div class="cards">
+  <!-- ORGANISASI -->
+  <section class="wrap block" id="organisasi">
+    <h2>Organisasi dan Pelatihan</h2>
 
-          <div class="card">
-            <h3>BEM Fasilkom UNSIKA</h3>
-            <p class="card-date">2026 - Sekarang</p>
-            <p class="card-role">Anggota Bidang Minat dan Bakat, Departemen Olahraga</p>
-            <ul>
-              <li>Jadi penghubung antara BEM Fasilkom dan UKM Olahraga Fasilkom UNSIKA.</li>
-              <li>Dipercaya jadi Koordinator Divisi Humas di Fasilkom Festival 2026 dan Fasilkom Cup x Fevoria 2026.</li>
-            </ul>
-          </div>
+    <div class="org">
+      <div class="org-text">
+        <h3>BEM Fasilkom UNSIKA</h3>
+        <p class="small">2026 sampai sekarang &middot; Anggota Bidang Minat dan Bakat, Departemen Olahraga</p>
+        <ul>
+          <li>Jadi penghubung antara BEM Fasilkom dan UKM Olahraga Fasilkom UNSIKA untuk menyampaikan informasi dan mengoordinasikan kegiatan.</li>
+          <li>Dipercaya jadi Koordinator Divisi Humas di Fasilkom Festival 2026 dan Fasilkom Cup x Fevoria 2026: mengoordinasikan anggota, mengatur alur komunikasi, dan mendukung publikasi kegiatan.</li>
+        </ul>
 
-          <div class="card">
-            <h3>UI Design Bootcamp</h3>
-            <p class="card-date">Februari 2026</p>
-            <p class="card-role">Special Skill Indonesia</p>
-            <ul>
-              <li>Belajar dasar UI/UX, elemen antarmuka, dan Atomic Design System.</li>
-              <li>Praktik di Figma: wireframe, desain high-fidelity, responsif, prototipe, dan animasi.</li>
-            </ul>
-          </div>
+        <h3 class="gap">UI Design Bootcamp, Special Skill Indonesia</h3>
+        <p class="small">Februari 2026</p>
+        <ul>
+          <li>Belajar dasar UI/UX, elemen antarmuka, dan Atomic Design System.</li>
+          <li>Praktik di Figma: wireframe, desain high-fidelity, desain responsif, prototipe, dan animasi.</li>
+        </ul>
 
-          <div class="card">
-            <h3>Universitas Singaperbangsa Karawang</h3>
-            <p class="card-date">2024 - Sekarang</p>
-            <p class="card-role">S1 Sistem Informasi, IPK 3,80/4,00</p>
-            <ul>
-              <li>Mempelajari pemrograman, algoritma, struktur data, dan basis data.</li>
-              <li>Mempelajari perancangan antarmuka, analisis data, dan proses bisnis.</li>
-            </ul>
-          </div>
-
-          <div class="card">
-            <h3>SMA Pusaka 1 Jakarta</h3>
-            <p class="card-date">2021 - 2024</p>
-            <p class="card-role">Ilmu Pengetahuan Sosial (IPS)</p>
-          </div>
-
-        </div>
+        <h3 class="gap">Pendidikan</h3>
+        <p><strong>Universitas Singaperbangsa Karawang</strong>, S1 Sistem Informasi, 2024 sampai sekarang (IPK 3,80/4,00)<br>
+        <strong>SMA Pusaka 1 Jakarta</strong>, IPS, 2021 sampai 2024</p>
       </div>
-    </section>
+      <figure class="org-photo">
+        <img class="zoom" src="images/organisasi.jpg" alt="Dokumentasi kegiatan organisasi">
+        <figcaption>Dokumentasi kegiatan organisasi</figcaption>
+      </figure>
+    </div>
+  </section>
 
-    <!-- CONTACT -->
-    <section id="contact">
-      <div class="container">
-        <h2>Kontak</h2>
-        <p class="about-text">Kalau mau ngobrol soal magang, kolaborasi, atau proyek, boleh hubungi lewat salah satu link di bawah.</p>
-        <div class="hero-buttons">
-          <a href="mailto:fahmi131005@gmail.com" class="btn btn-primary">Email</a>
-          <a href="https://wa.me/6282258956295" target="_blank" class="btn btn-outline">WhatsApp</a>
-          <a href="https://linkedin.com/in/ahmad-fahmi-hidayat-3985243b0" target="_blank" class="btn btn-outline">LinkedIn</a>
-          <a href="https://github.com/Fahmiihdyt" target="_blank" class="btn btn-outline">GitHub</a>
-        </div>
-      </div>
-    </section>
+  <!-- SKILL -->
+  <section class="wrap block" id="skill">
+    <h2>Skill</h2>
+    <dl class="skills">
+      <dt>Teknis</dt>
+      <dd>HTML, CSS, JavaScript, PHP, Java, C, C++, Python, MySQL, Laravel, Git, GitHub</dd>
+      <dt>Desain</dt>
+      <dd>UI/UX Design, Wireframing, Prototyping, Figma, Canva, Visual Design, Content Creation</dd>
+      <dt>Non-teknis</dt>
+      <dd>Komunikasi, kerja sama tim, kepemimpinan, koordinasi proyek, manajemen waktu, adaptasi, pemecahan masalah</dd>
+    </dl>
+  </section>
 
-  </main>
+  <!-- KONTAK -->
+  <section class="wrap block" id="kontak">
+    <h2>Kontak</h2>
+    <p class="lead">Kalau mau ngobrol soal magang, kolaborasi, atau proyek, hubungi saya lewat:</p>
+    <ul class="contact">
+      <li><a href="mailto:fahmi131005@gmail.com">fahmi131005@gmail.com</a></li>
+      <li><a href="https://wa.me/6282258956295" target="_blank">WhatsApp: +62 822 5895 6295</a></li>
+      <li><a href="https://linkedin.com/in/ahmad-fahmi-hidayat-3985243b0" target="_blank">LinkedIn</a></li>
+      <li><a href="https://github.com/Fahmiihdyt" target="_blank">GitHub</a></li>
+    </ul>
+  </section>
 
-  <footer>
-    <p>&copy; <span id="year">2026</span> Ahmad Fahmi Hidayat</p>
-  </footer>
+</main>
 
-  <script src="script.js"></script>
+<footer>
+  <div class="wrap">&copy; <span id="year">2026</span> Ahmad Fahmi Hidayat</div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
